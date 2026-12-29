@@ -1,0 +1,10 @@
+[package]
+name = "cellctl"
+version = "0.1.0"
+edition = "2021"
+license = "AGPL-3.0-only"
+description = "Standalone Rust CLI to read modem IMEI, MSISDN, SIM, registration, and signal info via CellularModemControl / cellulard"
+
+[[bin]]
+name = "cellctl"
+path = "src/main.rs"

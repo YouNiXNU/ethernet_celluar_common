@@ -1,0 +1,14 @@
+cli/target/
+*.o
+*.a
+*.dylib
+*.so
+*.mbn
+*.elf
+*.bin
+*.img
+*.dbr
+modemst*
+fsg*
+fsc*
+.DS_Store
