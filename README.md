@@ -1,6 +1,6 @@
-# ethernet-celluar-common
+# ethernet_celluar_common
 
-UniXNU macOS 的通用蜂窝网卡协议栈（与具体机型/SoC 解耦），将支持 raw-IP/QMI 的基带以**次级以太网接口**接入 macOS（默认 `PrimaryRank = Last`，Wi-Fi 始终优先；无 SIM 卡、射频关闭或关闭蜂窝数据时保持网线未插入状态）。
+YouNiXNU macOS 的通用蜂窝网卡协议栈（与具体机型/SoC 解耦），将支持 raw-IP/QMI 的基带以**次级以太网接口**接入 macOS（默认 `PrimaryRank = Last`，Wi-Fi 始终优先；无 SIM 卡、射频关闭或关闭蜂窝数据时保持网线未插入状态）。
 
 本仓库**仅包含通用代码**，不包含版级适配
 
