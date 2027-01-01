@@ -1,4 +1,4 @@
-# EthernetCellular
+# ethernet-celluar-common
 
 UniXNU macOS 的通用蜂窝网卡协议栈（与具体机型/SoC 解耦），将支持 raw-IP/QMI 的基带以**次级以太网接口**接入 macOS（默认 `PrimaryRank = Last`，Wi-Fi 始终优先；无 SIM 卡、射频关闭或关闭蜂窝数据时保持网线未插入状态）。
 
@@ -23,7 +23,7 @@ UniXNU macOS 的通用蜂窝网卡协议栈（与具体机型/SoC 解耦），�
 ## 作为子模块接入机型仓库
 
 ```sh
-git submodule add https://github.com/Chengdong-Yu/EthernetCellular.git cellular
+git submodule add https://github.com/YouNiXNU/ethernet-celluar-common.git cellular
 ```
 
 构建脚本直接引用 `cellular/kernel/`（编入内核归档）与 `cellular/daemon/`（编译为 macOS `cellulard`），如需捆绑 CLI 工具则交叉编译 `cellular/cli/`（`aarch64-apple-darwin`）并与 `cellulard` 一并签名加入 addon 及 trust bundle。
